@@ -16,7 +16,7 @@ Os comandos que ele reconhece são muito simples.Podemos imaginar que o computad
 Um conjunto completo de comandos conhecidos é chamado de 'lista de instruções', Às vezes abreviada para 'IL'.
 Diferentes tipos de computadores podem variar de acordo com o tamanho das ILs, e as instruções podem ser completamente diferentes em modelos diferentes.
 
-## Observação: linguagens de máquina são desenvolvidas por seres humanos.
+#### Observação: linguagens de máquina são desenvolvidas por seres humanos.
 
 Nenhum computador é capaz de criar um novo idioma no momento. No entanto, isso pode mudar em breve.
 Além disso, eles ainda estão evoluindo, e novas palavras são criadas todos os dias à medida que palavras antigas desaparecem. Esses idiomas são chamados de 'linguagens naturais'.
