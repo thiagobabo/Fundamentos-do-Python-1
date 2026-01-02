@@ -37,3 +37,32 @@ um conjunto de regras (formais ou informais, escritas ou intuitivamente) usadas 
 #### Semântica
 um conjunto de regras que determina se uma determinada frase faz sentido (por exemplo, "comi uma rosquinha" faz sentido, mas "uma rosquinha me comeu" não faz.
 
+# 1.1.4 Linguagem da máquina vs. linguagem de alto nível
+A IL é, na verdade, 
+#### o alfabeto de uma linguagem de máquina.
+Este é o conjunto de símbolos mais simples e primário que podemos usar para dar comandos a um computador. É a língua nativa do computador.
+Infelizmente, essa língua nativa está muito longe de ser a língua nativa humana. Nós dois (computadores e seres humanos) precisamos de algo mais, uma linguagem comum para computadores e seres humanos, ou uma ponte entre os dois mundos diferentes.
+Precisamos de uma linguagem na qual os humanos possam escrever seus programas e de uma linguagem que os computadores possam usar para executar os programas, uma linguagem que muito mais complexa do que uma linguagem de máquina e, no entanto, muito mais simples do que a linguagem natural.
+Essas linguagens são frequentemente 
+#### chamadas de linguagens de programação de alto nível.
+Eles são pelo menos um pouco semelhantes aos naturais, pois usam símbolos, palavras e convenções legíveis para os seres humanos. Essas linguagens permitem que seres humanos expressem comandos para computadores que são muito mais complexos do que aqueles oferecidos por ILs.
+Um programa escrito em uma linguagem de programação de alto nível é chamado de 
+#### código-fonte
+(em contraste com o código de máquina executado por computadores). Da mesma forma, o arquivo que contém o código-fonte é chamado de 
+#### arquivo-fonte.
+
+# 1.1.5 Compilação vs. interpretação
+A programação de computadores é o ato de compor os elementos da linguagem de programação selecionada na ordem que causará o efeito desejado. O efeito pode ser diferente em cada caso específico - depende da imaginação, do conhecimento e da experiência do programador.
+
+Obviamente, essa composição precisa ser correta em muitos sentidos:
+
+#### em ordem alfabética
+um programa precisa ser escrito em um script reconhecível, como romano, cirílico, etc.
+#### lexicamente
+cada linguagem de programação tem seu dicionário e você precisa dominá-lo; felizmente, é muito mais simples e menor do que o dicionário de qualquer linguagem natural;
+#### sintaticamente
+cada idioma tem suas regras e elas devem ser obedecidas;
+#### semanticamente
+o programa tem que fazer sentido.
+
+Infelizmente, um programador também pode cometer erros com cada um dos quatro sentidos acima.
