@@ -24,3 +24,16 @@ Além disso, eles ainda estão evoluindo, e novas palavras são criadas todos os
 # 1.1.3 O que faz uma linguagem?
 
 Podemos dizer que cada linguagem (máquina ou natural, não importa) consiste nos seguintes elementos:
+
+#### Um alfabeto
+Um conjunto de símbolos usado para criar palavras de um determinado idioma (por exemplo, o alfabeto latino apara inglês, o alfabeto cirílico para russo, o kanji para japonês e assim por diante).
+
+#### Uma lexis
+(também conhecido como dicionário), um conjunto de palavras que o idioma oferece aos usuários (por exemplo, a palavra "computador" vem do dicionário de português, enquanto "cmoptrue" não; o termo "chat" está presente nos dicionários de inglês e francês, mas com significados diferentes).
+
+#### Uma sintaxe
+um conjunto de regras (formais ou informais, escritas ou intuitivamente) usadas para determinar se uma determinada sequência de palavras forma uma sentença válida (por exemplo, "eu sou uma píton" é uma frase sintaticamente correta, enquanto "eu uma píton estou" não é.
+
+#### Semântica
+um conjunto de regras que determina se uma determinada frase faz sentido (por exemplo, "comi uma rosquinha" faz sentido, mas "uma rosquinha me comeu" não faz.
+
