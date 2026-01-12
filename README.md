@@ -56,13 +56,38 @@ A programação de computadores é o ato de compor os elementos da linguagem de 
 
 Obviamente, essa composição precisa ser correta em muitos sentidos:
 
-#### em ordem alfabética
+### em ordem alfabética
 um programa precisa ser escrito em um script reconhecível, como romano, cirílico, etc.
-#### lexicamente
+### lexicamente
 cada linguagem de programação tem seu dicionário e você precisa dominá-lo; felizmente, é muito mais simples e menor do que o dicionário de qualquer linguagem natural;
-#### sintaticamente
+### sintaticamente
 cada idioma tem suas regras e elas devem ser obedecidas;
-#### semanticamente
+### semanticamente
 o programa tem que fazer sentido.
 
-Infelizmente, um programador também pode cometer erros com cada um dos quatro sentidos acima.
+Infelizmente, um programador também pode cometer erros com cada um dos quatro sentidos acima. Cada um deles pode tornar o programa completamente inútil
+
+Vamos supor que você tenha escrito um programa com sucesso. Como convencer o computador a executá-lo? Você precisa tornar o programa em linguagem de máquina. Felizmente, a tradução pode ser feita por um computador, tornando todo o processo rápido e eficiente.
+#### Há duas maneiras diferentes de transformar um programa de uma linguagem de programação de alto nível em linguagem de máquina:
+
+### Compilação
+o programa de origem é convertido uma vez (no entanto, esse ato deve ser repetido cada vez que você modifica o código-fonte) ao obter um arquivo (por exemplo, um arquivo an.exe se o código for executado no MS Windows) contendo a máquina código. Agora você pode distribuir o arquivo em todo mundo; o programa que executa essa conversão é chamado de compilador ou traduzir.
+
+### Interpretação
+você (ou quelaquer ususário do código) pode traduzir o programa de origem toda vez que ele tiver que ser executado. O programa que executa esse tipo de transformação é chamado de interpretador, pois interpreta o código toda vez que se destina a ser executado. Isso também significa que você não pode apenas distribuir o código-fonte como está, porque o usuário final também precisa que o intérprete o execute.
+
+Devido a algumas razões fundamentais, uma determinada linguagem de programação de alto nível foi projetada para se enquadrar em uma dessas duas categorias.
+
+Existem muito poucas linguagens que podem ser compiladas e interpretadas. Normalmente, uma linguagem de programação é projetada com esse fator na mente de seus construtores - será compilada ou interpretada?
+
+## 1.1.6 O que o interpretador faz?
+
+Vamos supor mais uma vez que você escreveu um programa. Agora, ele existe como um arquivo de computador: um programa de computador é na verdade um pedaço de texto, então o código-fonte geralmente é colocado em arquivos de texto.
+
+Observação: ele precisa ser texto puro, sem nenhuma decoração, como fontes diferentes, cores, imagens incorporadas ou outras mídias. Agora você precisa chamar o interprete e permitir que ele leia o arquivo de origem.
+
+O intérprete lê o código-fonte de uma forma comum na cultura ocidental: da parte superior para a inferior e da esquqerda para a direita. Há algumas exceções - elas serão abordadas mais adiante neste curso.
+
+Primeiro de tudo, o intérprete verifica se todas as linhas subsequentes estão corretas (usando os quatro aspectos abordados anteriormente).
+
+Se o compilador encontrar um erro, ele terminará o trabalho imediatamente. O único resultado nesse caso é uma mensagem de erro.
