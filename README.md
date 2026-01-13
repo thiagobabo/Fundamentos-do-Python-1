@@ -91,3 +91,30 @@ O intérprete lê o código-fonte de uma forma comum na cultura ocidental: da pa
 Primeiro de tudo, o intérprete verifica se todas as linhas subsequentes estão corretas (usando os quatro aspectos abordados anteriormente).
 
 Se o compilador encontrar um erro, ele terminará o trabalho imediatamente. O único resultado nesse caso é uma mensagem de erro.
+
+O intéprete informará onde o erro está localizado e o que o causou. No entanto, essas mensagens podem ser enganosas, pois o intérprete não é capaz de seguir suas intenções exatas e pode detectar erros a alguma distância de suas causas reais.
+
+Por exemplo, se você tentar usar uma entidade de nome desconhecido, ela causará um erro, mas o erro será descoberto no local em que tenta usar a entidade, e não onde o nome da nova entidade foi introduzido.
+
+Em outras palavras, o motivo real geralmente está localizado um pouco mais cedo no código, por exemplo, no lugar onde você tinha que informar o intérprete que você usaria a entidade do nome.
+
+Se a linha parece boa, o intéprete tenta executá-la (observação: cada linha é geralmente executada separadamente, para que o "leitura-verificação-execute" do grupo possa ser repetido muitas vezes - mais vezes do que o número real de linhas no arquivo de origem, pois algumas partes do código podem ser executadas mais de uma vez).
+
+Também é possível que uma parte significativa do código seja executada com sucesso antes que o intérprete encontre um erro. Esse é o comportamento normal neste modelo de execução.
+
+Você pode perguntar agora: qual é o melhor? O modelo de "compilação" ou o modelo de "interpretação"? Não há uma resposta óbvia. Se houvesse, um desses modelos teria deixado de existir há muito tempo. Ambos têm suas vantagens e desvantagens.
+
+# 1.1.7 Compilação vs. Interpretação - Vantagens e Desvantagens
+
+### Compilação
+
+### Vantagens
+
+> a execução do código convertido é mais rápida;
+> apenas o usuário precisa ter o compilador - o usuário final pode usar o código sem ele;
+> o código traduzido é armazenado
+>  é que pode ser executado em computadores           > 
+
+
+
+                    
